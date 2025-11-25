@@ -1,0 +1,21 @@
+<head>
+    <style>
+        .img-box:hover{
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <div class="img-box">
+            <img id="mainImg" src="01.jpg" alt="示例圖片">
+        </div>
+        <button onclick="changeImage()">切換圖片</button>
+        <script>
+            function changeImage(){
+                var randomNum=Math.floor(Math.random()*2)+1;
+                document.getElementById("mainImg").src='0'+randomNum+'.jpg';
+            }
+        </script>
+    </center>
+</body>
